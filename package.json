@@ -1,0 +1,65 @@
+{
+  "name": "argus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Check a file against VirusTotal, MetaDefender, Kaspersky OpenTIP, Hybrid Analysis, abuse.ch and other services at once. By default only the SHA-256 hash leaves your computer.",
+  "keywords": [
+    "malware",
+    "antivirus",
+    "virus-scanner",
+    "virustotal",
+    "metadefender",
+    "hybrid-analysis",
+    "malwarebazaar",
+    "threat-intelligence",
+    "ioc",
+    "sha256",
+    "privacy",
+    "security",
+    "self-hosted",
+    "fastify",
+    "react"
+  ],
+  "homepage": "https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester#readme",
+  "bugs": "https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24.7"
+  },
+  "scripts": {
+    "dev:web": "vite web",
+    "dev:server": "node --watch --env-file-if-exists=.env server/src/index.ts",
+    "build": "vite build web",
+    "start": "node --env-file-if-exists=.env server/src/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p web && tsc -p server",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@fastify/cookie": "11.1.5",
+    "@fastify/helmet": "13.2.1",
+    "@fastify/rate-limit": "11.3.0",
+    "@fastify/static": "11.0.0",
+    "fastify": "5.12.9",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "eslint": "10.17.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  }
+}

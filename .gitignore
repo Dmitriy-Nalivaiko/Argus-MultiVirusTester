@@ -1,0 +1,40 @@
+node_modules/
+web/dist/
+coverage/
+*.log
+
+# База данных с аккаунтами
+server/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+# Резервные копии базы
+*.bak
+backup/
+backups/
+
+# Локальные настройки редакторов
+.vscode/
+.idea/
+
+# Секреты и ключи API: только в .env, никогда во фронтенде
+.env
+.env.*
+!.env.example
+# Ключи, токены и сертификаты в отдельных файлах
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*apikey*
+*api-key*
+*api_key*
+
+# Образцы вредоносных файлов никогда не коммитим
+samples/
+
+Thumbs.db
+.DS_Store

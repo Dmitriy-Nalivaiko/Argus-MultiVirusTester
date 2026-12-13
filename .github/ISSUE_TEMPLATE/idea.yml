@@ -1,0 +1,33 @@
+name: Идея
+description: Предложить новую возможность, источник или улучшение
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Опишите задачу, а не только решение: так проще найти вариант, который подойдёт всем. Хотите подключить новый сервис проверки? Укажите, есть ли у него API для поиска по хешу и бесплатный ключ.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу это решает
+      description: Кому и в какой ситуации это нужно.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Как это могло бы работать
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Что ещё рассматривали
+
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Участие
+      options:
+        - label: Готов(а) сделать pull request

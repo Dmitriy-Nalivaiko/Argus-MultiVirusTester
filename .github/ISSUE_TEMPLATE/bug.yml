@@ -1,0 +1,66 @@
+name: Ошибка
+description: Что-то работает не так, как ожидалось
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что сообщаете! Issue видят все, поэтому **не прикладывайте личные файлы, ключи API, пароли и cookie**, а со скриншотов уберите ключи и личные данные.
+        Нашли уязвимость? Не пишите о ней здесь, сообщите приватно: см. [политику безопасности](https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester/security/policy).
+
+  - type: textarea
+    id: what
+    attributes:
+      label: Что произошло
+      description: Что вы делали и что пошло не так. Текст ошибки, если есть.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить
+      placeholder: |
+        1. Открыть страницу «Источники»
+        2. Нажать …
+        3. Увидеть …
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что ожидали
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Где запущен Argus
+      options:
+        - Локально (npm start)
+        - Режим разработки (npm run dev:web / dev:server)
+        - Свой сервер
+        - Чужой публичный экземпляр
+    validations:
+      required: true
+
+  - type: input
+    id: env
+    attributes:
+      label: Версия Argus, браузер, ОС, версия Node.js
+      placeholder: "1.0.0, Firefox 140, Windows 11, Node 24.18"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Лог сервера или консоли браузера
+      description: Перед вставкой проверьте, что в логе нет ключей, паролей и адресов вашего сервера, которые вы не хотите показывать.
+      render: shell
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Проверка
+      options:
+        - label: Я не приложил(а) личные файлы, ключи API, пароли и cookie
+          required: true
