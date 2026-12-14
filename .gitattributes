@@ -1,0 +1,2 @@
+# Батники с LF ломаются на метках и goto
+*.cmd text eol=crlf

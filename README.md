@@ -53,7 +53,9 @@ Argus — открытый сайт для проверки файлов. Вы �
 
 ## Быстрый старт
 
-Нужен Node.js 24.7 или новее (встроенные `node:sqlite` и `crypto.argon2`).
+**Windows, одним кликом.** Скачайте [Argus.zip](https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester/releases/latest/download/Argus.zip), распакуйте и дважды щёлкните `Argus.cmd`. Если Node.js нет, он поставит его через winget, затем соберёт сайт и откроет его в браузере. Первый запуск занимает 2–3 минуты, следующие — секунды.
+
+**Вручную, на любой системе.** Нужен Node.js 24.7 или новее (встроенные `node:sqlite` и `crypto.argon2`). На macOS и Linux то же, что `Argus.cmd`, делает `node scripts/launch.mjs`.
 
 ```sh
 git clone https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester.git

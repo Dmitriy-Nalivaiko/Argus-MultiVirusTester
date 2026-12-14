@@ -6,6 +6,12 @@
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-14
+
+### Добавлено
+
+- Запуск одним кликом на Windows: `Argus.cmd` ставит Node.js через winget, если его нет, доустанавливает зависимости и пересобирает сайт, когда они устарели, запускает сервер и открывает браузер. Повторный запуск просто открывает уже работающий сайт. На macOS и Linux то же делает `node scripts/launch.mjs`.
+
 ## [1.0.0] - 2026-12-13
 
 Первый публичный выпуск.
@@ -31,5 +37,6 @@
 - Инструкции: [START.md](START.md) для запуска на своём компьютере, [docs/GUIDE.md](docs/GUIDE.md) для ключей и бесплатного хостинга (Oracle Cloud Always Free + DuckDNS + Caddy).
 - Тесты на vitest, проверки typecheck, lint и build в GitHub Actions.
 
-[Unreleased]: https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester/releases/tag/v1.1.0
 [1.0.0]: https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester/releases/tag/v1.0.0

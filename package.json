@@ -1,6 +1,6 @@
 {
   "name": "argus",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Check a file against VirusTotal, MetaDefender, Kaspersky OpenTIP, Hybrid Analysis, abuse.ch and other services at once. By default only the SHA-256 hash leaves your computer.",
   "keywords": [

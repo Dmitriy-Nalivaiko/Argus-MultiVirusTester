@@ -53,7 +53,9 @@ Files uploaded in full become available to VirusTotal users, and all Tria.ge upl
 
 ## Quick start
 
-You need Node.js 24.7 or newer (for the built-in `node:sqlite` and `crypto.argon2`).
+**Windows, one click.** Download [Argus.zip](https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester/releases/latest/download/Argus.zip), unpack it and double-click `Argus.cmd`. If Node.js is missing, it installs it with winget, then builds the site and opens it in your browser. The first run takes 2–3 minutes, later ones take seconds.
+
+**Manually, on any OS.** You need Node.js 24.7 or newer (for the built-in `node:sqlite` and `crypto.argon2`). On macOS and Linux, `node scripts/launch.mjs` does what `Argus.cmd` does.
 
 ```sh
 git clone https://github.com/Dmitriy-Nalivaiko/Argus-MultiVirusTester.git
